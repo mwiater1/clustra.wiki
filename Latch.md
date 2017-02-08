@@ -1,3 +1,13 @@
-Latch page.
+### About
+Latch is a DIY smart switch based on the [Orange Pi Zero](http://www.orangepi.org/orangepizero/). A [3D design](https://www.tinkercad.com/embed/14fGaZzrOV4) is available for viewing.
 
-[3D Mockup](https://www.tinkercad.com/embed/14fGaZzrOV4)
+### Features
+* Remotely turn AC devices on/off.
+
+### Parts 
+The following parts are needed to build your own Latch.
+
+| Part | Model | Quanitity | Link |
+| --- | --- | --- | --- |
+| Micro-controller | Orange Pi Zero | x1 | [Main Site](http://www.orangepi.org/orangepizero/) |
+| Enclosure | Custom | x1 |[TinkerCAD](https://www.tinkercad.com/things/14fGaZzrOV4-clustra-latch) |
