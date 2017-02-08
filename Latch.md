@@ -11,3 +11,4 @@ The following parts are needed to build your own Latch.
 | --- | --- | --- | --- |
 | Micro-controller | Orange Pi Zero | x1 | [Main Site](http://www.orangepi.org/orangepizero/) |
 | Enclosure | Custom | x1 |[TinkerCAD](https://www.tinkercad.com/things/14fGaZzrOV4-clustra-latch) |
+| Electrical Wire | Romex 14-2 | x1 | [Lowes](https://www.lowes.com/pd/Southwire-Romex-SIMpull-15-ft-14-2-Non-Metallic-Wire-By-The-Roll/50188989) |
